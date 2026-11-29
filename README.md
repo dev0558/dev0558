@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bhargav-raj-dutta-80251a1b4/"><img src="https://img.shields.io/badge/LinkedIn-0b0f14?style=for-the-badge&logo=linkedin&logoColor=3df58a" alt="LinkedIn" /></a>
-  <a href="https://portfolio-sand-rho-82.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b0f14?style=for-the-badge&logo=vercel&logoColor=3df58a" alt="Portfolio" /></a>
+  <a href="https://bhargav-raj-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b0f14?style=for-the-badge&logo=vercel&logoColor=3df58a" alt="Portfolio" /></a>
   <a href="https://tryhackme.com/p/braj611"><img src="https://img.shields.io/badge/TryHackMe-0b0f14?style=for-the-badge&logo=tryhackme&logoColor=3df58a" alt="TryHackMe" /></a>
   <a href="https://braj-0558.itch.io/dubai-atc-simulator"><img src="https://img.shields.io/badge/itch.io-0b0f14?style=for-the-badge&logo=itchdotio&logoColor=3df58a" alt="itch.io" /></a>
   <img src="https://komarev.com/ghpvc/?username=dev0558&color=0a8a4c&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
