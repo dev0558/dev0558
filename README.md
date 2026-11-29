@@ -1,16 +1,17 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1322,50:16294a,100:38d4ff&height=210&section=header&text=Bhargav%20Raj%20Dutta&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Cybersecurity%20Engineer%20%C2%B7%20Dubai%2C%20UAE&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Bhargav Raj Dutta, Cybersecurity Engineer in Dubai" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1322,50:16294a,100:38d4ff&height=210&section=header&text=Bhargav%20Raj%20Dutta&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Founder%20%26%20CEO%20%40%20Bytebash%20%C2%B7%20Dubai%2C%20UAE&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Bhargav Raj Dutta, Founder and CEO at Bytebash, Dubai" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38D4FF&center=true&vCenter=true&width=720&lines=Cybersecurity+Engineer+%40+Exploit3rs;Building+tools+for+SOC%2C+threat+intel+and+GRC;Hardening+cloud+with+Infrastructure+as+Code;Shipping+fun+side+projects+from+Dubai" alt="Cybersecurity Engineer at Exploit3rs. Building tools for SOC, threat intel and GRC. Hardening cloud with Infrastructure as Code. Shipping fun side projects from Dubai." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38D4FF&center=true&vCenter=true&width=720&lines=Founder+%26+CEO+%40+Bytebash;Cybersecurity+engineer%3A+SOC%2C+pentesting+and+cloud;Building+tools+for+SOC%2C+threat+intel+and+GRC;Hardening+cloud+with+Infrastructure+as+Code;Shipping+fun+side+projects+from+Dubai" alt="Founder and CEO at Bytebash. Cybersecurity engineer: SOC, pentesting and cloud. Building tools for SOC, threat intel and GRC. Hardening cloud with Infrastructure as Code. Shipping fun side projects from Dubai." />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bhargav-raj-dutta-80251a1b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://portfolio-sand-rho-82.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b1322?style=for-the-badge&logo=vercel&logoColor=38d4ff" alt="Portfolio" /></a>
   <a href="https://braj-0558.itch.io/dubai-atc-simulator"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io" /></a>
+  <a href="https://tryhackme.com/p/braj611"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=C11111" alt="TryHackMe" /></a>
   <img src="https://komarev.com/ghpvc/?username=dev0558&color=38d4ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
@@ -19,14 +20,20 @@
 ```bash
 ┌──(bhargav㉿dubai)-[~]
 └─$ whoami
-Bhargav Raj Dutta · Cybersecurity Engineer @ Exploit3rs · Dubai, UAE
+Bhargav Raj Dutta · Founder & CEO @ Bytebash · Dubai, UAE
 
 └─$ cat focus.txt
+→ Bytebash: security awareness people actually learn from (reveal coming soon)
 → SOC automation & AI-assisted triage
 → Threat intelligence: IOC enrichment, MITRE ATT&CK, CISA KEV
 → Cloud security: AWS hardening as Infrastructure as Code
 → GRC tooling: ISO 27001:2022 & NIST CSF 2.0 readiness
-→ Security awareness that people actually learn from
+
+└─$ cat history.txt
+→ Cyber Security Engineer @ Exploit3rs (Dec 2025 – Sep 2026): pentesting, SOC, AWS
+→ IT Intern @ Banke International Properties (2025)
+→ BIT, Cyber Security & Forensics @ Murdoch University Dubai
+→ 4th place RIFT CTF 2025 · Runners-up, 2025 Winter Hackathon
 
 └─$ echo $MOTTO
 "Build the tool you wish the SOC already had."
@@ -84,7 +91,7 @@ Bhargav Raj Dutta · Cybersecurity Engineer @ Exploit3rs · Dubai, UAE
 
 ## Let's connect
 
-I'm always happy to talk **blue team, threat intel, cloud security or GRC automation**, or to hear your Rush Hour score in my ATC game. Find me on [LinkedIn](https://www.linkedin.com/in/bhargav-raj-dutta-80251a1b4/) or browse my [portfolio](https://portfolio-sand-rho-82.vercel.app/).
+I'm always happy to talk **Bytebash, blue team, threat intel, cloud security or GRC automation**, or to hear your Rush Hour score in my ATC game. Find me on [LinkedIn](https://www.linkedin.com/in/bhargav-raj-dutta-80251a1b4/) or browse my [portfolio](https://portfolio-sand-rho-82.vercel.app/).
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38d4ff,50:16294a,100:0b1322&height=110&section=footer" width="100%" alt="" />
