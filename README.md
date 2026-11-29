@@ -32,7 +32,7 @@ Bhargav Raj Dutta · Cybersecurity Engineer @ Exploit3rs · Dubai, UAE
 "Build the tool you wish the SOC already had."
 ```
 
-## 🛡️ Security projects
+## Security projects
 
 | Project | What it does |
 | :-- | :-- |
@@ -45,17 +45,17 @@ Bhargav Raj Dutta · Cybersecurity Engineer @ Exploit3rs · Dubai, UAE
 | **[Phishing Awareness Platform](https://github.com/dev0558/Phishing-Awareness-Simulation-Platform)** | Self-hosted, **authorized phishing simulations** that measure clicks and reports, then turn them into targeted training. It never stores real passwords. |
 | **[Aegis](https://github.com/dev0558/aegis)** · [live](https://aegis-phi-nine.vercel.app) | **Gesture-controlled 3D cyber threat map**: MediaPipe hand tracking on a three.js globe. Your camera never leaves your device. |
 
-## 🚀 Things I built for fun (and learned a lot from)
+## Things I built for fun (and learned a lot from)
 
 | Project | What it does |
 | :-- | :-- |
-| **[Dubai ATC Simulator](https://github.com/dev0558/dubai-atc-simulator)** · [play](https://dev0558.github.io/dubai-atc-simulator/) · [itch.io](https://braj-0558.itch.io/dubai-atc-simulator) | Run the tower at **Dubai International**: real DXB layout, A* taxi routing, runway incursions and a map from Sharjah to JBR. 🛫 |
+| **[Dubai ATC Simulator](https://github.com/dev0558/dubai-atc-simulator)** · [play](https://dev0558.github.io/dubai-atc-simulator/) · [itch.io](https://braj-0558.itch.io/dubai-atc-simulator) | Run the tower at **Dubai International**: real DXB layout, A* taxi routing, runway incursions and a map from Sharjah to JBR. |
 | **[Live Translator](https://github.com/dev0558/live-translator)** | **Live translated captions** for talks, running fully local on Whisper + Opus-MT/NLLB. |
 | **[Wallet Card](https://github.com/dev0558/wallet-card)** · [live](https://wallet-card-sandy.vercel.app) | A digital business card in about a minute: QR contact sharing, works offline (PWA). |
 | **[SkyPulse](https://github.com/dev0558/skypulse)** | Real-time flight tracker with a vintage aviation dashboard. |
 | **[Monthly Expense Tracker](https://github.com/dev0558/monthly-expense-tracker)** | Multi-user expense tracker for the UAE: Next.js, Postgres, money stored as integer fils. |
 
-## 🧰 Toolbox
+## Toolbox
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,py,bash,powershell,html,css&theme=dark" alt="Languages: TypeScript, JavaScript, Python, Bash, PowerShell, HTML, CSS" /><br/>
@@ -64,7 +64,7 @@ Bhargav Raj Dutta · Cybersecurity Engineer @ Exploit3rs · Dubai, UAE
   <img src="https://skillicons.dev/icons?i=postgres,sqlite,git,githubactions,vercel&theme=dark" alt="Data and delivery: PostgreSQL, SQLite, Git, GitHub Actions, Vercel" />
 </p>
 
-## 📊 GitHub stats
+## GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=dev0558&show_icons=true&hide_border=true&bg_color=0d1420&title_color=e0b65a&icon_color=38d4ff&text_color=c9d6e4&rank_icon=github&count_private=true" alt="GitHub stats for dev0558" />
@@ -82,7 +82,7 @@ Bhargav Raj Dutta · Cybersecurity Engineer @ Exploit3rs · Dubai, UAE
   </picture>
 </p>
 
-## 🤝 Let's connect
+## Let's connect
 
 I'm always happy to talk **blue team, threat intel, cloud security or GRC automation**, or to hear your Rush Hour score in my ATC game. Find me on [LinkedIn](https://www.linkedin.com/in/bhargav-raj-dutta-80251a1b4/) or browse my [portfolio](https://portfolio-sand-rho-82.vercel.app/).
 
