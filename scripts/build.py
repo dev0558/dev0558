@@ -183,7 +183,7 @@ def neofetch(stats, today):
     for item in kv:
         rows.append(("blank", "") if item is None else ("kv", item))
     rows.append(("section", "Contact"))
-    rows += [("kv", ("LinkedIn", "bhargav-raj-dutta")), ("kv", ("TryHackMe", "braj611")),
+    rows += [("kv", ("Email", "bhargav@bytebash.dev")), ("kv", ("LinkedIn", "bhargav-raj-dutta")), ("kv", ("TryHackMe", "braj611")),
              ("kv", ("Portfolio", "bhargav-raj-portfolio.vercel.app"))]
     rows.append(("blank", ""))
     rows.append(("section", "GitHub Stats"))
