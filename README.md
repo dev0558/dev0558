@@ -82,7 +82,6 @@
 ```bash
 └─$ cat contact.txt
 → Happy to talk Bytebash, blue team, threat intel, cloud security or GRC automation.
-→ Also happy to hear your Rush Hour score in my ATC game.
 → Email: bhargav@bytebash.dev (fastest way to reach me)
 → LinkedIn: linkedin.com/in/bhargav-raj-dutta-80251a1b4
 ```
